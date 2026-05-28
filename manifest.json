@@ -1,0 +1,18 @@
+{
+    "manifest_version": 3,
+    "name": "Tammy Extension",
+    "version": "1.0.0",
+    "permissions": ["scripting"],
+    "description": "Simple chrome extension made by me",
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "tammy.png"
+    },
+    "content_scripts": [
+        {
+            "matches": ["https://www.youtube.com/*"],
+            "js": ["concept.js"]
+        }
+    ]
+    
+}
