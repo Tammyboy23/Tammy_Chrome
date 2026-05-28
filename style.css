@@ -1,0 +1,15 @@
+body {
+  font-family: Arial;
+  width: 300px;
+  padding: 10px;
+}
+
+div {
+  margin-top: 10px;
+  padding: 5px;
+  border-bottom: 1px solid #ccc;
+}
+
+button {
+  margin-top: 5px;
+}
